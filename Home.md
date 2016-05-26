@@ -1,1 +1,1 @@
-******Welcome to the Ipreo2.1 Hackathon ********
+******Ipreo2.1 Hackathon ********
